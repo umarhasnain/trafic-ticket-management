@@ -78,7 +78,7 @@ export default function ContactPage() {
       <section className="relative  min-h-[620px] md:min-h-[680px] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
         <Image
-          src="/assets/images/cellphone-image.png"
+          src="/assets/images/attorney-photographs.png"
           alt="Contact The Traffic Law Firm"
           fill
           priority

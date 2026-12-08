@@ -1,11 +1,11 @@
 "use client";
 
 import Image from "next/image";
-
+// h-[560px] md:h-[720px] lg:h-[800px]
 export default function ImageBanner({
-  image = "/assets/images/img3.png",
+  image = "/assets/images/attorney-photographs.png",
   alt = "Banner",
-  height = "h-[460px] md:h-[620px] lg:h-[700px]",
+  height = "h-auto",
   rounded = true,
   shadow = true,
 }) {

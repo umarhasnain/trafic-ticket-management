@@ -55,9 +55,9 @@ export default function WhyChooseUs() {
 
               <div className="relative rounded-4xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/assets/images/img2.png"
+                  src="/assets/images/attorney-photographs11.png"
                   alt="Traffic Assistance"
-                  width={800}
+                  width={1000}
                   height={900}
                   className="w-full h-162.5 object-cover"
                 />

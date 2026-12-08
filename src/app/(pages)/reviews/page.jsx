@@ -100,7 +100,7 @@ export default function ReviewsPage() {
       <section className="relative w-full overflow-hidden bg-brand-blue py-24 lg:py-32 min-h-[440px] lg:min-h-[500px] flex items-center justify-center">
         {/* Courthouse Background Image */}
         <Image
-          src="/assets/images/courthouse.jpg"
+          src="/assets/images/reviews.png"
           alt="Courthouse Defense Representation"
           fill
           priority

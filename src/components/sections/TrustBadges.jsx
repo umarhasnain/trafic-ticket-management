@@ -68,12 +68,12 @@ export default function TrustBadges() {
           className="relative mt-14 mb-16 overflow-hidden rounded-[30px] shadow-2xl"
         >
           <Image
-            src="/assets/images/img1.png"
+            src="/assets/images/attorney-photographs11.png"
             alt="Trusted Traffic Ticket Services"
             width={1400}
             height={700}
             priority
-            className="h-[280px] md:h-[420px] w-full object-cover transition duration-700 hover:scale-105"
+            className="h-[480px] md:h-[620px] w-full object-cover transition duration-700 hover:scale-105"
           />
 
           {/* Overlay */}
