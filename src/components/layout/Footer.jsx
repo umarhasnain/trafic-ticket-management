@@ -21,8 +21,8 @@ export default function Footer() {
             <Image
               src="/assets/images/tlf-footer.png"
               alt="The Traffic Law Firm"
-              width={180}
-              height={65}
+              width={200}
+              height={55}
               className="h-16 w-auto object-contain"
             />
 
