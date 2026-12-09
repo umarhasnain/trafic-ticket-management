@@ -19,7 +19,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Image
-              src="/assets/images/tlf-icon.png"
+              src="/assets/images/tlf-footer.png"
               alt="The Traffic Law Firm"
               width={180}
               height={65}
