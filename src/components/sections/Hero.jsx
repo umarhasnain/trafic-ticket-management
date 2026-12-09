@@ -161,7 +161,7 @@ export default function Hero() {
             data-aos="fade-down"
           >
             <Image
-              src="/assets/images/tlf-logo-3d.png"
+              src="/assets/images/tlf-new-logo"
               alt="The Traffic Law Firm - Here to Defend You"
               width={320}
               height={180}

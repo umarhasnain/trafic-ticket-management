@@ -115,7 +115,7 @@ export default function ReviewsPage() {
           {/* Centered TLF Logo with Swoosh Animation */}
           <div className="flex justify-center mb-6" data-aos="fade-down">
             <Image
-              src="/assets/images/tlf-logo-3d.png"
+              src="/assets/images/tlf-new-logo"
               alt="The Traffic Law Firm"
               width={220}
               height={90}

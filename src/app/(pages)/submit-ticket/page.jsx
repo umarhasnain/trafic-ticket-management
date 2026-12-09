@@ -1235,7 +1235,7 @@ export default function SubmitTicketPage() {
         <div className="relative z-10 max-w-7xl mx-auto px-5 py-28 w-full text-center">
 
           <img
-            src="/assets/images/tlf-logo-3d.png"
+            src="/assets/images/tlf-new-logo"
             alt="TLF"
             className="h-20 lg:h-24 mx-auto mb-8 drop-shadow-2xl animate-swoosh"
           />
